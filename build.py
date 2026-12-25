@@ -39,12 +39,12 @@ def fmt_date(d):
 
 # The house ribbon (2026-12-25): the livery band that rides at the top of every
 # page of the house — the door, the Shelf, and the Log. Webring stops, nothing more.
-RIBBON = ('<div style="background:#58111A;color:#e9c46a;font-family:\'Tobacco Serif\',Georgia,'
+RIBBON = ('<div style="background:#58111A;color:#DAA520;font-family:\'Tobacco Serif\',Georgia,'
           '\'Times New Roman\',serif;display:flex;justify-content:space-between;align-items:center;'
           'padding:7px 14px;font-size:13.5px;line-height:1.4">'
-          '<a href="https://robertmcatee.net/" style="color:#f4e3b2;text-decoration:none;letter-spacing:.14em">ROBERT MᶜATEE</a>'
-          '<span><a href="https://robertmcatee.net/projects" style="color:#e9c46a;text-decoration:none;margin-left:16px">Projects</a>'
-          '<a href="https://robertmcatee.net/log" style="color:#e9c46a;text-decoration:none;margin-left:16px">The Log</a></span></div>')
+          '<a href="https://robertmcatee.net/" style="color:#DAA520;text-decoration:none;letter-spacing:.14em">ROBERT MᶜATEE</a>'
+          '<span><a href="https://robertmcatee.net/projects" style="color:#DAA520;text-decoration:none;margin-left:16px">Projects</a>'
+          '<a href="https://robertmcatee.net/log" style="color:#DAA520;text-decoration:none;margin-left:16px">The Log</a></span></div>')
 
 entries = []
 for fn in sorted(os.listdir(POSTS), reverse=True):
