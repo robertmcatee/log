@@ -21,10 +21,11 @@ CSS = """
   article ul{margin:.4em 0 .4em 1.2em;padding:0}
   a{color:var(--ink)}
   .toc{background:var(--tile);border:1.5px solid var(--border);padding:10px 28px;margin:26px 0}
-  .toc .row{display:flex;gap:16px;padding:11px 0;border-bottom:1px solid var(--border)}
+  .toc .row{padding:13px 0;border-bottom:1px solid var(--border)}
   .toc .row:last-child{border-bottom:none}
-  .toc .d{flex:0 0 7.2em;color:var(--muted);white-space:nowrap}
-  .toc .t{flex:1}
+  .toc .d{color:var(--muted);font-size:.88rem;letter-spacing:.1em;text-transform:uppercase}
+  .toc .t{font-size:1.12rem;margin:.15em 0}
+  .toc .p{color:var(--muted);margin:.1em 0 0}
   footer{text-align:center;color:var(--muted);font-size:.9rem;margin-top:34px}
   .back{font-size:.95rem}
   @font-face{font-family:'Tobacco Serif';src:url('FPATH/TobaccoSerif-Regular-0.5.otf') format('opentype');font-weight:400;font-style:normal;font-display:swap}
@@ -92,11 +93,14 @@ for date, stem, src in entries:
 </html>
 """
     open(os.path.join(d,'index.html'),'w').write(page)
-    built.append((date, title, stem))
+    text = re.sub(r'<[^>]+>', ' ', frag)
+    text = html.unescape(re.sub(r'\s+', ' ', text)).strip()
+    preview = text[:170].rsplit(' ', 1)[0] + ('\u2026' if len(text) > 170 else '')
+    built.append((date, title, stem, preview))
 
 rows = '\n'.join(
-    f'    <div class="row"><div class="d">{fmt_date(d)}</div><div class="t"><a href="{s}/">{html.escape(t)}</a></div></div>'
-    for d, t, s in built)
+    f'    <div class="row"><div class="d">{fmt_date(d)}</div><div class="t"><a href="{s}/">{html.escape(t)}</a></div><p class="p">{html.escape(p)}</p></div>'
+    for d, t, s, p in built)
 index = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
