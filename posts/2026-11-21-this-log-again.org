@@ -1,0 +1,8 @@
+Four years between posts is long enough. This page is a project log
+now: every project above gets written up here as it ships, changes,
+or breaks. First housekeeping — the old Downloads section is gone.
+The Saigo executables that lived here were removed from the Pi a
+while ago and the links were dead; the project itself lives on at
+GitHub, under Projects. And the ShellBeacon project page gained the
+QRZ link today, so it and the station page finally point at QRZ the
+same way.

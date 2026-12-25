@@ -1,0 +1,7 @@
+The stopgap in the entry below has been replaced. H.R. 1520
+was signed on December 12 -- Public Law 119-163 -- and most
+government funding now runs through March 19, 2027. The tracker
+shows where each of the twelve bills stands; it keeps itself
+current.
+
+- [[https://robertmcatee.net/funding/][robertmcatee.net/funding]]

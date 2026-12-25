@@ -1,0 +1,23 @@
+In 2018 two registries recorded my arms: the Society of American
+Armigers as AA0033, and the International Association of Amateur
+Heralds by design certificate the year before. Both give the field
+as Sanguine, a stain, and the crest in its first form, a rattlesnake
+on a grassy mound. I bear the field as Gules and simplified the
+crest almost at once. I asked both societies to correct their
+records; neither has answered. Three records of one achievement, no
+two alike, and a correction with nowhere to go.
+
+Heraldry has no shared way to write an achievement down as data, so
+I wrote one. The Armorial Record Format keeps a coat of arms the
+way vCard keeps a person: armiger, status, and the achievement as
+structured data, with the blazon as a view generated from it.
+Corrections are new records that supersede the old and carry the
+old record's hash; where the model cannot yet say what a blazon
+says, the blazon governs; artwork is the artist's liberty and stays
+out of it. Draft 0.1, CC BY 4.0, under Projects above.
+
+First adopter is the Roll of Arms: 31 of its 32 entries are now
+records, rendered from their data. The exception is the Isleño
+Founders, who bear no arms. Writing the Roll's records changed the
+draft three times in one evening: arms held by statute, arms
+devised for another, arms inherited. That is what a pilot is for.

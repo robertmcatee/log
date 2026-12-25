@@ -1,0 +1,6 @@
+The guile-web-server-example repo finally holds the servers that
+were actually built here in October 2026, not the 2022 hello-world
+it started as: the stdlib trial server, the Fibers variant, and the
+production GnuTLS server, with a README that tells the cutover and
+rollback story straight. Re-verified on the modern Guile 3.0 stack
+before publishing.

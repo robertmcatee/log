@@ -1,0 +1,4 @@
+The ShellBeacon repo was renamed to just shellbeacon, given a real
+project page under my main domain, and tidied up: what it sends, the
+reference station, the companion status page, requirements, and a
+quick start. The fork is a project now, not a pile of scripts on a Pi.
