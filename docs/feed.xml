@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>The Log — Robert McAtee</title>
+  <subtitle>The project log of Robert McAtee — what was built, why, and what happened when it met the real world.</subtitle>
+  <link href="https://robertmcatee.net/blog/feed.xml" rel="self"/>
+  <link href="https://robertmcatee.net/blog/"/>
+  <id>https://robertmcatee.net/blog/</id>
+  <updated>2026-12-24T12:00:00-06:00</updated>
+  <author><name>Robert McAtee</name><uri>https://robertmcatee.net/</uri></author>
+  <entry>
+    <title>The Roll of Arms of Bexar</title>
+    <link href="https://robertmcatee.net/blog/2026-12-24-the-roll-of-arms-of-bexar/"/>
+    <id>https://robertmcatee.net/blog/2026-12-24-the-roll-of-arms-of-bexar/</id>
+    <published>2026-12-24T12:00:00-06:00</published>
+    <updated>2026-12-24T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;The College of Arms of Bexar is the heraldic body I founded on 1
+November 2026, on the Spanish pattern: a Cronista Rey de Armas certifies
+arms and keeps records, and the College&#x27;s record is its Roll, the
+Registrum Armorum San Antonio de Béxar.&lt;/p&gt;
+&lt;p&gt;The Roll records the arms borne in Bexar County and its neighbouring
+country — the governments, military commands, institutions, and persons
+of the county — each entered with its blazon and the authority for it,
+and nothing admitted that is not documented. Where an entry is painted,
+the College paints it; my own achievement is the standard of
+construction the paintings are held to. Military entries are kept by
+representation: one bearer for each installation&#x27;s senior command, and
+one for each mission the county is known by, and a bearer that departs
+or is inactivated comes off.&lt;/p&gt;
+&lt;p&gt;Every entry is also kept as data, one structured record for each
+bearer of arms in the Armorial Record Format, the blazon generated from
+the record — so the Roll can be rebuilt from its records and checked
+against them.&lt;/p&gt;
+&lt;p&gt;The Roll stands at thirty-two entries. On 24 December 2026 it took
+the house dress of robertmcatee.net: Tobacco Serif, on the record
+paper.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://robertmcatee.net/bexarcollegeofarms/&quot;&gt;The
+Roll&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a
+href=&quot;https://robertmcatee.net/bexarcollegeofarms/records.html&quot;&gt;The
+Records&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a
+href=&quot;https://github.com/robertmcatee/bexarcollegeofarms&quot;&gt;Source&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Tobacco Serif 0.5</title>
+    <link href="https://robertmcatee.net/blog/2026-12-23-tobacco-serif-0-5/"/>
+    <id>https://robertmcatee.net/blog/2026-12-23-tobacco-serif-0-5/</id>
+    <published>2026-12-23T12:00:00-06:00</published>
+    <updated>2026-12-23T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;Published the first release of Tobacco Serif, a revival of the Pica
+Roman No. 1 of Binny &amp;amp; Ronaldson — the face of the first type
+specimen book printed in the United States (Philadelphia, 1812), and for
+thirty years the American book face. I drew it from the leaves of the
+1812 specimen itself, figures and all, in four styles. It is free for
+personal use, and it lives on the tobacco page with the foundry&#x27;s
+history and the specimens.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://robertmcatee.net/tobacco/&quot;&gt;The tobacco
+page&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/robertmcatee/tobacco&quot;&gt;Source&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
+  <entry>
+    <title>A nativity in twelve by twelve</title>
+    <link href="https://robertmcatee.net/blog/2026-12-23-a-nativity-in-twelve-by-twelve/"/>
+    <id>https://robertmcatee.net/blog/2026-12-23-a-nativity-in-twelve-by-twelve/</id>
+    <published>2026-12-23T12:00:00-06:00</published>
+    <updated>2026-12-23T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;The Vintage Computing Christmas Challenge asked for one exact object:
+a 12x12 square, a plus border with CHRISTMAS rotated inside it, on any
+machine and in any language, vintage preferred. Most entrants make it as
+small as they can. The rules also allow the other direction – maximum
+beauty – and any colour, anywhere on the screen.&lt;/p&gt;
+&lt;p&gt;I chose Texas Instruments PC Scheme 3.03, the 1988 DOS Scheme,
+running as a 386 under DOSBox. Then the useful question: could a
+nativity go inside the Christmas block with just colours? It could.
+Every DOS text cell carries its own letter colour and background, so the
+144 required cells are a 12x12 mosaic. The characters stay exactly as
+required; their backgrounds make the star, the stable, Mary in blue,
+Joseph in red, and the Child in the manger. TI&#x27;s own window attributes
+do the work, in 40x25 text mode, and the final screen holds nothing but
+the square.&lt;/p&gt;
+&lt;p&gt;One honest caveat: colour 6 is DOS brown, and DOSBox renders it
+olive. The stable is gold-olive in the screenshot. On CGA hardware it
+would be brown.&lt;/p&gt;
+&lt;p&gt;AI use: wrote the code. I chose TI PC Scheme and directed a nativity
+formed only from the colours of the required CHRISTMAS block. Muse
+designed the 12x12 colour mosaic, wrote and tested the Scheme program,
+and prepared the screenshots.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a
+href=&quot;https://github.com/robertmcatee/vccc-2026-ti-pc-scheme&quot;&gt;Source,
+screenshots, and verification&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;img src=&quot;https://robertmcatee.net/blog/vccc-2026-nativity.png&quot;
+style=&quot;width:100%;max-width:560px;height:auto;&quot;
+alt=&quot;The required CHRISTMAS square, its cell colours forming a nativity&quot; /&gt;&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>The Tally</title>
+    <link href="https://robertmcatee.net/blog/2026-12-18-the-tally/"/>
+    <id>https://robertmcatee.net/blog/2026-12-18-the-tally/</id>
+    <published>2026-12-18T12:00:00-06:00</published>
+    <updated>2026-12-18T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;The Tally is a session log for Star Citizen. Write down what you
+flew, how long it took, and what it paid, and it reckons the aUEC per
+hour for each activity – hauling, mining, salvage, bounty hunting, and
+the rest – ranked best first. The guides all answer what an hour is
+worth in the abstract; this one answers from your own sessions.&lt;/p&gt;
+&lt;p&gt;The log lives in the browser that reads the page, nowhere else;
+nothing is sent to a server. It keeps company with Pieces of Eight,
+built the same evening: that one reckons what a cargo is worth, this one
+what an hour is.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a
+href=&quot;https://robertmcatee.net/the-tally/&quot;&gt;robertmcatee.net/the-tally&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/robertmcatee/the-tally&quot;&gt;Source&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Pieces of Eight</title>
+    <link href="https://robertmcatee.net/blog/2026-12-18-pieces-of-eight/"/>
+    <id>https://robertmcatee.net/blog/2026-12-18-pieces-of-eight/</id>
+    <published>2026-12-18T12:00:00-06:00</published>
+    <updated>2026-12-18T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;Pieces of Eight is a trade planner for Windrose, a pirate survival
+game. The game lets you sell 28 goods, and each is tied to the one
+faction Buyer who takes it; enter what is in the hold and the planner
+totals the haul at each faction base, in Piastre and in Guineas –
+Guineas reckoned at the 20 Piastre the Smuggler Provisioner pays for
+them, against the 50 he charges.&lt;/p&gt;
+&lt;p&gt;It also sets the Trade Goods Merchant&#x27;s prices against the Buyers&#x27;.
+Five goods sell to a Buyer for 50 Piastre a crate more than the merchant
+charges – Medicine doubles, 50 into 100 – and two, Spirits and
+Munitions, lose money bought for resale.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a
+href=&quot;https://robertmcatee.net/pieces-of-eight/&quot;&gt;robertmcatee.net/pieces-of-eight&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a
+href=&quot;https://github.com/robertmcatee/pieces-of-eight&quot;&gt;Source&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Pacemaker</title>
+    <link href="https://robertmcatee.net/blog/2026-12-18-pacemaker/"/>
+    <id>https://robertmcatee.net/blog/2026-12-18-pacemaker/</id>
+    <published>2026-12-18T12:00:00-06:00</published>
+    <updated>2026-12-18T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;Pacemaker is a companion for a PACER account: case search through the
+PACER Case Locator, a watchlist, deadlines, a fee log, and a Rule 6
+deadline calculator, Texas holidays counted.&lt;/p&gt;
+&lt;p&gt;PACER&#x27;s APIs send no CORS headers, so the calls cannot live in the
+browser. A small Cloudflare Worker stands between the page and PACER,
+and what the app keeps – watchlist, deadlines, fees – is stored
+server-side, keyed to the signed-in account. The page itself is plain
+files on GitHub Pages. It supersedes a short-lived dashboard
+experiment.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a
+href=&quot;https://robertmcatee.net/pacemaker/&quot;&gt;robertmcatee.net/pacemaker&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/robertmcatee/pacemaker&quot;&gt;Source&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Catechismus</title>
+    <link href="https://robertmcatee.net/blog/2026-12-18-catechismus/"/>
+    <id>https://robertmcatee.net/blog/2026-12-18-catechismus/</id>
+    <published>2026-12-18T12:00:00-06:00</published>
+    <updated>2026-12-18T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;Catechismus is Biblia&#x27;s engine turned to a catechism. The reader is
+work-generic – lessons, questions, search, a stable address for every
+question – and the demonstration is the Baltimore Catechism No. 2 of
+1885, public domain: 37 lessons, 421 questions. The Compendium of the
+Catechism is the work the engine was shaped for, but its text is the
+Libreria Editrice Vaticana&#x27;s and is not published here; one importer
+would carry it the way this one carries Baltimore&#x27;s.&lt;/p&gt;
+&lt;p&gt;Both readers gained the light-and-dark toggle in the header of every
+page the same evening. It had lived in the reading toolbar, on reading
+pages only; now it sits in the header, where a reader can find it.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a
+href=&quot;https://robertmcatee.net/catechismus/&quot;&gt;robertmcatee.net/catechismus&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a
+href=&quot;https://robertmcatee.net/biblia/&quot;&gt;robertmcatee.net/biblia&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a
+href=&quot;https://github.com/robertmcatee/catechismus&quot;&gt;Source&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
+  <entry>
+    <title>A mission control for the station</title>
+    <link href="https://robertmcatee.net/blog/2026-12-16-a-mission-control-for-the-station/"/>
+    <id>https://robertmcatee.net/blog/2026-12-16-a-mission-control-for-the-station/</id>
+    <published>2026-12-16T12:00:00-06:00</published>
+    <updated>2026-12-16T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;The station page has a companion: mission control. The station page
+is a snapshot, regenerated on a timer; this one is live – the browser
+fetches the station&#x27;s telemetry file from the Pi every sixty seconds and
+keeps it on screen. The page lives on GitHub Pages, but the telemetry
+still comes from the Pi, which is rather the point of the station.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a
+href=&quot;https://robertmcatee.net/kj5gby-control/&quot;&gt;robertmcatee.net/kj5gby-control&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a
+href=&quot;https://github.com/robertmcatee/kj5gby-control&quot;&gt;Source&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Funded through March 19</title>
+    <link href="https://robertmcatee.net/blog/2026-12-12-funded-through-march-19/"/>
+    <id>https://robertmcatee.net/blog/2026-12-12-funded-through-march-19/</id>
+    <published>2026-12-12T12:00:00-06:00</published>
+    <updated>2026-12-12T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;The stopgap in the entry below has been replaced. H.R. 1520 was
+signed on December 12 – Public Law 119-163 – and most government funding
+now runs through March 19, 2027. The tracker shows where each of the
+twelve bills stands; it keeps itself current.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a
+href=&quot;https://robertmcatee.net/funding/&quot;&gt;robertmcatee.net/funding&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Biblia, and Saigo again</title>
+    <link href="https://robertmcatee.net/blog/2026-12-10-biblia-and-saigo-again/"/>
+    <id>https://robertmcatee.net/blog/2026-12-10-biblia-and-saigo-again/</id>
+    <published>2026-12-10T12:00:00-06:00</published>
+    <updated>2026-12-10T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;Two small things in one evening.&lt;/p&gt;
+&lt;p&gt;Biblia is a Bible reader made of plain files: the complete
+public-domain Douay-Rheims and Clementine Vulgate, 73 books each, direct
+references, search, stable verse links, English and Latin side by side,
+and pages that read well on a phone. There is no database and no
+application server. I sent it to the Dicastery for Communication and
+asked whether they would consider it as a replacement for the present
+Bible pages in the Vatican.va archive. The prototype is independent; the
+offer is the reader and its importer, not anyone else&#x27;s text.&lt;/p&gt;
+&lt;p&gt;Saigo has been rebuilt. The old Go program is gone, replaced by one
+offline HTML file: numbered one-time-pad books from the operating
+system&#x27;s cryptographic random source, two printable copies, import and
+export, encryption and decryption, and spent lines marked before
+ciphertext appears. Save the file, disconnect, and open it in a browser.
+Solarized, light or dark.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a
+href=&quot;https://robertmcatee.net/biblia/&quot;&gt;robertmcatee.net/biblia&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a
+href=&quot;https://robertmcatee.net/saigo/&quot;&gt;robertmcatee.net/saigo&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Super flumina Babylonis</title>
+    <link href="https://robertmcatee.net/blog/2026-12-08-super-flumina-babylonis/"/>
+    <id>https://robertmcatee.net/blog/2026-12-08-super-flumina-babylonis/</id>
+    <published>2026-12-08T12:00:00-06:00</published>
+    <updated>2026-12-08T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;A page made the rounds this week: a pelican riding a bicycle, drawn
+as ASCII characters by a raymarcher in a single HTML file – no canvas,
+no images, the picture computed one character at a time. I wanted one of
+my own, on a subject I would choose.&lt;/p&gt;
+&lt;p&gt;Mine is Super flumina Babylonis – Psalm 137 in the Hebrew count,
+Psalmus 136 in the Vulgate; the page shows both numberings, since mine
+is not the only Bible on the shelf. A weeping willow on the bank of the
+river, two harps hung in its branches and a third laid down in the
+grass, and beneath the tree the exiles themselves, seated, a staff and a
+traveler&#x27;s bundle beside them. Reeds and stones along the shore, a path
+worn down to the water; across the river, Babylon – towers and a
+ziggurat and a date palm – all of it doubled in the water. The scene is
+a signed-distance field raymarched into a grid of characters, a
+hundred-odd across, shaded cell by cell like the pelican, because the
+technique was the point.&lt;/p&gt;
+&lt;p&gt;The psalm stands whole beneath the scene, laid out the way the
+manuscripts lay out a leaf: the picture above, the text below. The Latin
+is set in a Gothic textura – the hand the psalters were actually written
+in, embedded in the file – with the reference rubricated above it, one
+great initial in gold on lapis at the opening, the verse numbers in red,
+and the Grail Psalms underneath each verse as a gloss. A whole day turns
+over the scene on its own slow round – first light and sunrise, bright
+noon, the golden hour, dusk, and full dark – a moon rising with the
+night and laying its glitter on the river; when the dark is complete,
+the harp answers the fourth verse&#x27;s question – one note, a second that
+dies quickly, and silence. Press P and you may pluck the harps yourself;
+the strings are synthesized in the page, a Karplus-Strong pluck, no
+recordings. Drag to look around, scroll to draw near.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a
+href=&quot;https://robertmcatee.net/super-flumina/&quot;&gt;robertmcatee.net/super-flumina&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a
+href=&quot;https://github.com/robertmcatee/super-flumina&quot;&gt;Source&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Is the government funded?</title>
+    <link href="https://robertmcatee.net/blog/2026-12-07-is-the-government-funded/"/>
+    <id>https://robertmcatee.net/blog/2026-12-07-is-the-government-funded/</id>
+    <published>2026-12-07T12:00:00-06:00</published>
+    <updated>2026-12-07T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;The shutdown counters on the news sites are bloated — ads, tickers,
+and commentary around a number that fits on one line. The number was
+four days when I built this.&lt;/p&gt;
+&lt;p&gt;So: one page. Is the government funded? When does the money run out?
+Where do the twelve appropriations bills stand? That is all it says, in
+Solarized, light or dark.&lt;/p&gt;
+&lt;p&gt;It keeps itself current without me. Once an hour a small script reads
+the Bill Status files the Government Publishing Office publishes — the
+primary record behind Congress.gov, no API key and no news site in
+between — and rewrites the page&#x27;s data. The current stopgap is Public
+Law 119-103, funding through December 11, 2026. None of the twelve
+FY2027 bills is law yet; the House has passed three, the Senate
+none.&lt;/p&gt;
+&lt;p&gt;One thing I wanted on the page because it is where I work: the
+federal courts have no bill of their own. The Judiciary is funded inside
+Financial Services and General Government, H.R. 8495, so the page says
+so, with that bill&#x27;s stage, where a reader can find it.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a
+href=&quot;https://robertmcatee.net/funding/&quot;&gt;robertmcatee.net/funding&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;img src=&quot;https://robertmcatee.net/blog/government-never-funded.png&quot;
+style=&quot;width:100%;max-width:560px;height:auto;&quot;
+alt=&quot;Wait, the government isn&amp;#39;t funded? It never was.&quot; /&gt;&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>A vCard for coats of arms</title>
+    <link href="https://robertmcatee.net/blog/2026-11-30-a-vcard-for-coats-of-arms/"/>
+    <id>https://robertmcatee.net/blog/2026-11-30-a-vcard-for-coats-of-arms/</id>
+    <published>2026-11-30T12:00:00-06:00</published>
+    <updated>2026-11-30T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;In 2018 two registries recorded my arms: the Society of American
+Armigers as AA0033, and the International Association of Amateur Heralds
+by design certificate the year before. Both give the field as Sanguine,
+a stain, and the crest in its first form, a rattlesnake on a grassy
+mound. I bear the field as Gules and simplified the crest almost at
+once. I asked both societies to correct their records; neither has
+answered. Three records of one achievement, no two alike, and a
+correction with nowhere to go.&lt;/p&gt;
+&lt;p&gt;Heraldry has no shared way to write an achievement down as data, so I
+wrote one. The Armorial Record Format keeps a coat of arms the way vCard
+keeps a person: armiger, status, and the achievement as structured data,
+with the blazon as a view generated from it. Corrections are new records
+that supersede the old and carry the old record&#x27;s hash; where the model
+cannot yet say what a blazon says, the blazon governs; artwork is the
+artist&#x27;s liberty and stays out of it. Draft 0.1, CC BY 4.0, under
+Projects above.&lt;/p&gt;
+&lt;p&gt;First adopter is the Roll of Arms: 31 of its 32 entries are now
+records, rendered from their data. The exception is the Isleño Founders,
+who bear no arms. Writing the Roll&#x27;s records changed the draft three
+times in one evening: arms held by statute, arms devised for another,
+arms inherited. That is what a pilot is for.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>This log, again</title>
+    <link href="https://robertmcatee.net/blog/2026-11-21-this-log-again/"/>
+    <id>https://robertmcatee.net/blog/2026-11-21-this-log-again/</id>
+    <published>2026-11-21T12:00:00-06:00</published>
+    <updated>2026-11-21T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;Four years between posts is long enough. This page is a project log
+now: every project above gets written up here as it ships, changes, or
+breaks. First housekeeping — the old Downloads section is gone. The
+Saigo executables that lived here were removed from the Pi a while ago
+and the links were dead; the project itself lives on at GitHub, under
+Projects. And the ShellBeacon project page gained the QRZ link today, so
+it and the station page finally point at QRZ the same way.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>The Guile servers go public</title>
+    <link href="https://robertmcatee.net/blog/2026-11-21-the-guile-servers-go-public/"/>
+    <id>https://robertmcatee.net/blog/2026-11-21-the-guile-servers-go-public/</id>
+    <published>2026-11-21T12:00:00-06:00</published>
+    <updated>2026-11-21T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;The guile-web-server-example repo finally holds the servers that were
+actually built here in October 2026, not the 2022 hello-world it started
+as: the stdlib trial server, the Fibers variant, and the production
+GnuTLS server, with a README that tells the cutover and rollback story
+straight. Re-verified on the modern Guile 3.0 stack before
+publishing.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>ShellBeacon gets a proper page</title>
+    <link href="https://robertmcatee.net/blog/2026-11-07-shellbeacon-gets-a-proper-page/"/>
+    <id>https://robertmcatee.net/blog/2026-11-07-shellbeacon-gets-a-proper-page/</id>
+    <published>2026-11-07T12:00:00-06:00</published>
+    <updated>2026-11-07T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;The ShellBeacon repo was renamed to just shellbeacon, given a real
+project page under my main domain, and tidied up: what it sends, the
+reference station, the companion status page, requirements, and a quick
+start. The fork is a project now, not a pile of scripts on a Pi.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>A live station page</title>
+    <link href="https://robertmcatee.net/blog/2026-11-07-a-live-station-page/"/>
+    <id>https://robertmcatee.net/blog/2026-11-07-a-live-station-page/</id>
+    <published>2026-11-07T12:00:00-06:00</published>
+    <updated>2026-11-07T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;The KJ5GBY station page went live here on the Pi: the telemetry the
+beacon transmits, decoded into a table; patio weather from a 433 MHz
+sensor with a 24-hour sparkline; and locator charts for the subsquare,
+the grid square, and a range chart with true 5, 10, and 20-mile rings. A
+login-protected control panel followed — voice and RF switches, a
+say-it-now announcement, and an action log.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>The beacon learns telemetry</title>
+    <link href="https://robertmcatee.net/blog/2026-10-17-the-beacon-learns-telemetry/"/>
+    <id>https://robertmcatee.net/blog/2026-10-17-the-beacon-learns-telemetry/</id>
+    <published>2026-10-17T12:00:00-06:00</published>
+    <updated>2026-10-17T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;The Pi took a full round of updates and the beacon grew up: every
+cycle now sends a telemetry packet alongside the position — CPU
+temperature, load, free memory, disk use, uptime, and a web-server
+health bit, with the standard PARM, UNIT, EQNS, and BITS definitions to
+describe it. The station became its own little public dashboard on
+aprs.fi.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Trying to Join the 1kb Club</title>
+    <link href="https://robertmcatee.net/blog/2022-11-17-trying-to-join-the-1kb-club/"/>
+    <id>https://robertmcatee.net/blog/2022-11-17-trying-to-join-the-1kb-club/</id>
+    <published>2022-11-17T12:00:00-06:00</published>
+    <updated>2022-11-17T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;I have submitted this domain to the 1kb Club. If it is accepted it
+will appear on the group&#x27;s website.&lt;/p&gt;
+&lt;p&gt;Update: it was accepted. The root page is still under a kilobyte.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Hello World</title>
+    <link href="https://robertmcatee.net/blog/2022-08-04-hello-world/"/>
+    <id>https://robertmcatee.net/blog/2022-08-04-hello-world/</id>
+    <published>2022-08-04T12:00:00-06:00</published>
+    <updated>2022-08-04T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;I have redone this site once more. I am opting to use Emacs
+org-mode&#x27;s ox-export tool. That&#x27;s all for now.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>A tartan, registered</title>
+    <link href="https://robertmcatee.net/blog/2020-04-14-a-tartan-registered/"/>
+    <id>https://robertmcatee.net/blog/2020-04-14-a-tartan-registered/</id>
+    <published>2020-04-14T12:00:00-06:00</published>
+    <updated>2020-04-14T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;Backfilled while reviving this log, because it belongs in the record:
+the tartan I designed for my family in 2018 was entered in the Scottish
+Register of Tartans today, reference 12817. Full entry under Projects,
+above.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a
+href=&quot;https://www.tartanregister.gov.uk/tartanDetails?ref=12817&quot;&gt;Scottish
+Register of Tartans — ref. 12817&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
+  <entry>
+    <title>A coat of arms, assumed</title>
+    <link href="https://robertmcatee.net/blog/2017-08-07-a-coat-of-arms-assumed/"/>
+    <id>https://robertmcatee.net/blog/2017-08-07-a-coat-of-arms-assumed/</id>
+    <published>2017-08-07T12:00:00-06:00</published>
+    <updated>2017-08-07T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;Assumed my arms at San Antonio. Recorded with:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a
+href=&quot;https://americanarmigers.us/register/mcatee-robert-timothy&quot;&gt;Society
+of American Armigers — AA0033, registered 25 February 2018&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a
+href=&quot;http://amateurheralds.com/gallery/details.php?image_id=406&quot;&gt;International
+Association of Amateur Heralds — Design certificate, 1 October
+2017&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
+</feed>

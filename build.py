@@ -61,12 +61,16 @@ def title_for(date, stem):
     return slug.replace('-', ' ').title()
 
 built = []
+feed_entries = []
 for date, stem, src in entries:
     title = title_for(date, stem)
     frag = subprocess.run(['pandoc','-f','org','-t','html'],
                           input=src, capture_output=True, text=True).stdout
     frag = frag.replace('vccc-2026-nativity.png','../vccc-2026-nativity.png') \
                .replace('government-never-funded.png','../government-never-funded.png')
+    feed_frag = frag.replace('src="../', 'src="https://robertmcatee.net/blog/') \
+                    .replace('href="../', 'href="https://robertmcatee.net/blog/')
+    feed_entries.append((date, title, stem, feed_frag))
     d = os.path.join(OUT, stem); os.makedirs(d, exist_ok=True)
     page = f"""<!DOCTYPE html>
 <html lang="en">
@@ -74,6 +78,7 @@ for date, stem, src in entries:
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)} — The Log — Robert McAtee</title>
+<link rel="alternate" type="application/atom+xml" title="The Log — Robert McAtee" href="/blog/feed.xml">
 <style>{CSS.replace('FPATH','..')}</style>
 </head>
 <body>
@@ -108,6 +113,7 @@ index = f"""<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Log — Robert McAtee</title>
 <meta name="description" content="The project log of Robert McAtee — what was built, why, and what happened when it met the real world.">
+<link rel="alternate" type="application/atom+xml" title="The Log — Robert McAtee" href="/blog/feed.xml">
 <style>{CSS.replace('FPATH','.')}</style>
 </head>
 <body>
@@ -121,12 +127,39 @@ index = f"""<!DOCTYPE html>
   <div class="toc">
 {rows}
   </div>
-  <footer><p>Robert McAtee · San Antonio, Texas · <a href="https://robertmcatee.net/">robertmcatee.net</a></p></footer>
+  <footer><p>Robert McAtee · San Antonio, Texas · <a href="https://robertmcatee.net/">robertmcatee.net</a> · <a href="feed.xml">Feed</a></p></footer>
 </div>
 </body>
 </html>
 """
 open(os.path.join(OUT,'index.html'),'w').write(index)
+
+# The Atom feed (added 2026-12-25): full text, newest first, written beside the index.
+def rfc3339(d):
+    return d + 'T12:00:00-06:00'
+feed_items = '\n'.join(
+    '  <entry>\n'
+    f'    <title>{html.escape(t)}</title>\n'
+    f'    <link href="https://robertmcatee.net/blog/{s}/"/>\n'
+    f'    <id>https://robertmcatee.net/blog/{s}/</id>\n'
+    f'    <published>{rfc3339(d)}</published>\n'
+    f'    <updated>{rfc3339(d)}</updated>\n'
+    f'    <content type="html">{html.escape(f)}</content>\n'
+    '  </entry>'
+    for d, t, s, f in feed_entries)
+feed = f"""<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>The Log — Robert McAtee</title>
+  <subtitle>The project log of Robert McAtee — what was built, why, and what happened when it met the real world.</subtitle>
+  <link href="https://robertmcatee.net/blog/feed.xml" rel="self"/>
+  <link href="https://robertmcatee.net/blog/"/>
+  <id>https://robertmcatee.net/blog/</id>
+  <updated>{rfc3339(feed_entries[0][0])}</updated>
+  <author><name>Robert McAtee</name><uri>https://robertmcatee.net/</uri></author>
+{feed_items}
+</feed>
+"""
+open(os.path.join(OUT,'feed.xml'),'w').write(feed)
 for img in ('vccc-2026-nativity.png','government-never-funded.png'):
     subprocess.run(['cp', os.path.join(ASSETS,img), os.path.join(OUT,img)], check=True)
 print('built', len(built), 'posts')
