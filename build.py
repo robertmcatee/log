@@ -37,6 +37,15 @@ CSS = """
 def fmt_date(d):
     return datetime.date.fromisoformat(d).strftime('%d %B %Y')
 
+# The house ribbon (2026-12-25): the livery band that rides at the top of every
+# page of the house — the door, the Shelf, and the Log. Webring stops, nothing more.
+RIBBON = ('<div style="background:#58111A;color:#e9c46a;font-family:\'Tobacco Serif\',Georgia,'
+          '\'Times New Roman\',serif;display:flex;justify-content:space-between;align-items:center;'
+          'padding:7px 14px;font-size:13.5px;line-height:1.4">'
+          '<a href="https://robertmcatee.net/" style="color:#f4e3b2;text-decoration:none;letter-spacing:.14em">ROBERT MᶜATEE</a>'
+          '<span><a href="https://robertmcatee.net/projects" style="color:#e9c46a;text-decoration:none;margin-left:16px">Projects</a>'
+          '<a href="https://robertmcatee.net/log" style="color:#e9c46a;text-decoration:none;margin-left:16px">The Log</a></span></div>')
+
 entries = []
 for fn in sorted(os.listdir(POSTS), reverse=True):
     if not fn.endswith('.org'): continue
@@ -68,8 +77,8 @@ for date, stem, src in entries:
                           input=src, capture_output=True, text=True).stdout
     frag = frag.replace('vccc-2026-nativity.png','../vccc-2026-nativity.png') \
                .replace('government-never-funded.png','../government-never-funded.png')
-    feed_frag = frag.replace('src="../', 'src="https://robertmcatee.net/blog/') \
-                    .replace('href="../', 'href="https://robertmcatee.net/blog/')
+    feed_frag = frag.replace('src="../', 'src="https://robertmcatee.net/log/') \
+                    .replace('href="../', 'href="https://robertmcatee.net/log/')
     feed_entries.append((date, title, stem, feed_frag))
     d = os.path.join(OUT, stem); os.makedirs(d, exist_ok=True)
     page = f"""<!DOCTYPE html>
@@ -78,10 +87,11 @@ for date, stem, src in entries:
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)} — The Log — Robert McAtee</title>
-<link rel="alternate" type="application/atom+xml" title="The Log — Robert McAtee" href="/blog/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="The Log — Robert McAtee" href="/log/feed.xml">
 <style>{CSS.replace('FPATH','..')}</style>
 </head>
 <body>
+{RIBBON}
 <div class="wrap">
   <header>
     <p class="back"><a href="../">&larr; THE LOG</a></p>
@@ -113,10 +123,11 @@ index = f"""<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Log — Robert McAtee</title>
 <meta name="description" content="The project log of Robert McAtee — what was built, why, and what happened when it met the real world.">
-<link rel="alternate" type="application/atom+xml" title="The Log — Robert McAtee" href="/blog/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="The Log — Robert McAtee" href="/log/feed.xml">
 <style>{CSS.replace('FPATH','.')}</style>
 </head>
 <body>
+{RIBBON}
 <div class="wrap">
   <header>
     <h1>THE LOG</h1>
@@ -140,8 +151,8 @@ def rfc3339(d):
 feed_items = '\n'.join(
     '  <entry>\n'
     f'    <title>{html.escape(t)}</title>\n'
-    f'    <link href="https://robertmcatee.net/blog/{s}/"/>\n'
-    f'    <id>https://robertmcatee.net/blog/{s}/</id>\n'
+    f'    <link href="https://robertmcatee.net/log/{s}/"/>\n'
+    f'    <id>https://robertmcatee.net/log/{s}/</id>\n'
     f'    <published>{rfc3339(d)}</published>\n'
     f'    <updated>{rfc3339(d)}</updated>\n'
     f'    <content type="html">{html.escape(f)}</content>\n'
@@ -151,9 +162,9 @@ feed = f"""<?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Log — Robert McAtee</title>
   <subtitle>The project log of Robert McAtee — what was built, why, and what happened when it met the real world.</subtitle>
-  <link href="https://robertmcatee.net/blog/feed.xml" rel="self"/>
-  <link href="https://robertmcatee.net/blog/"/>
-  <id>https://robertmcatee.net/blog/</id>
+  <link href="https://robertmcatee.net/log/feed.xml" rel="self"/>
+  <link href="https://robertmcatee.net/log/"/>
+  <id>https://robertmcatee.net/log/</id>
   <updated>{rfc3339(feed_entries[0][0])}</updated>
   <author><name>Robert McAtee</name><uri>https://robertmcatee.net/</uri></author>
 {feed_items}

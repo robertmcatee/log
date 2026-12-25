@@ -2,15 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Log — Robert McAtee</title>
   <subtitle>The project log of Robert McAtee — what was built, why, and what happened when it met the real world.</subtitle>
-  <link href="https://robertmcatee.net/blog/feed.xml" rel="self"/>
-  <link href="https://robertmcatee.net/blog/"/>
-  <id>https://robertmcatee.net/blog/</id>
+  <link href="https://robertmcatee.net/log/feed.xml" rel="self"/>
+  <link href="https://robertmcatee.net/log/"/>
+  <id>https://robertmcatee.net/log/</id>
   <updated>2026-12-24T12:00:00-06:00</updated>
   <author><name>Robert McAtee</name><uri>https://robertmcatee.net/</uri></author>
   <entry>
     <title>The Roll of Arms of Bexar</title>
-    <link href="https://robertmcatee.net/blog/2026-12-24-the-roll-of-arms-of-bexar/"/>
-    <id>https://robertmcatee.net/blog/2026-12-24-the-roll-of-arms-of-bexar/</id>
+    <link href="https://robertmcatee.net/log/2026-12-24-the-roll-of-arms-of-bexar/"/>
+    <id>https://robertmcatee.net/log/2026-12-24-the-roll-of-arms-of-bexar/</id>
     <published>2026-12-24T12:00:00-06:00</published>
     <updated>2026-12-24T12:00:00-06:00</updated>
     <content type="html">&lt;p&gt;The College of Arms of Bexar is the heraldic body I founded on 1
@@ -46,8 +46,8 @@ href=&quot;https://github.com/robertmcatee/bexarcollegeofarms&quot;&gt;Source&lt
   </entry>
   <entry>
     <title>Tobacco Serif 0.5</title>
-    <link href="https://robertmcatee.net/blog/2026-12-23-tobacco-serif-0-5/"/>
-    <id>https://robertmcatee.net/blog/2026-12-23-tobacco-serif-0-5/</id>
+    <link href="https://robertmcatee.net/log/2026-12-23-tobacco-serif-0-5/"/>
+    <id>https://robertmcatee.net/log/2026-12-23-tobacco-serif-0-5/</id>
     <published>2026-12-23T12:00:00-06:00</published>
     <updated>2026-12-23T12:00:00-06:00</updated>
     <content type="html">&lt;p&gt;Published the first release of Tobacco Serif, a revival of the Pica
@@ -66,8 +66,8 @@ page&lt;/a&gt;&lt;/li&gt;
   </entry>
   <entry>
     <title>A nativity in twelve by twelve</title>
-    <link href="https://robertmcatee.net/blog/2026-12-23-a-nativity-in-twelve-by-twelve/"/>
-    <id>https://robertmcatee.net/blog/2026-12-23-a-nativity-in-twelve-by-twelve/</id>
+    <link href="https://robertmcatee.net/log/2026-12-23-a-nativity-in-twelve-by-twelve/"/>
+    <id>https://robertmcatee.net/log/2026-12-23-a-nativity-in-twelve-by-twelve/</id>
     <published>2026-12-23T12:00:00-06:00</published>
     <updated>2026-12-23T12:00:00-06:00</updated>
     <content type="html">&lt;p&gt;The Vintage Computing Christmas Challenge asked for one exact object:
@@ -96,15 +96,15 @@ and prepared the screenshots.&lt;/p&gt;
 href=&quot;https://github.com/robertmcatee/vccc-2026-ti-pc-scheme&quot;&gt;Source,
 screenshots, and verification&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src=&quot;https://robertmcatee.net/blog/vccc-2026-nativity.png&quot;
+&lt;p&gt;&lt;img src=&quot;https://robertmcatee.net/log/vccc-2026-nativity.png&quot;
 style=&quot;width:100%;max-width:560px;height:auto;&quot;
 alt=&quot;The required CHRISTMAS square, its cell colours forming a nativity&quot; /&gt;&lt;/p&gt;
 </content>
   </entry>
   <entry>
     <title>The Tally</title>
-    <link href="https://robertmcatee.net/blog/2026-12-18-the-tally/"/>
-    <id>https://robertmcatee.net/blog/2026-12-18-the-tally/</id>
+    <link href="https://robertmcatee.net/log/2026-12-18-the-tally/"/>
+    <id>https://robertmcatee.net/log/2026-12-18-the-tally/</id>
     <published>2026-12-18T12:00:00-06:00</published>
     <updated>2026-12-18T12:00:00-06:00</updated>
     <content type="html">&lt;p&gt;The Tally is a session log for Star Citizen. Write down what you
@@ -125,8 +125,8 @@ href=&quot;https://robertmcatee.net/the-tally/&quot;&gt;robertmcatee.net/the-tal
   </entry>
   <entry>
     <title>Pieces of Eight</title>
-    <link href="https://robertmcatee.net/blog/2026-12-18-pieces-of-eight/"/>
-    <id>https://robertmcatee.net/blog/2026-12-18-pieces-of-eight/</id>
+    <link href="https://robertmcatee.net/log/2026-12-18-pieces-of-eight/"/>
+    <id>https://robertmcatee.net/log/2026-12-18-pieces-of-eight/</id>
     <published>2026-12-18T12:00:00-06:00</published>
     <updated>2026-12-18T12:00:00-06:00</updated>
     <content type="html">&lt;p&gt;Pieces of Eight is a trade planner for Windrose, a pirate survival
@@ -149,8 +149,8 @@ href=&quot;https://github.com/robertmcatee/pieces-of-eight&quot;&gt;Source&lt;/a
   </entry>
   <entry>
     <title>Pacemaker</title>
-    <link href="https://robertmcatee.net/blog/2026-12-18-pacemaker/"/>
-    <id>https://robertmcatee.net/blog/2026-12-18-pacemaker/</id>
+    <link href="https://robertmcatee.net/log/2026-12-18-pacemaker/"/>
+    <id>https://robertmcatee.net/log/2026-12-18-pacemaker/</id>
     <published>2026-12-18T12:00:00-06:00</published>
     <updated>2026-12-18T12:00:00-06:00</updated>
     <content type="html">&lt;p&gt;Pacemaker is a companion for a PACER account: case search through the
@@ -171,8 +171,8 @@ href=&quot;https://robertmcatee.net/pacemaker/&quot;&gt;robertmcatee.net/pacemak
   </entry>
   <entry>
     <title>Catechismus</title>
-    <link href="https://robertmcatee.net/blog/2026-12-18-catechismus/"/>
-    <id>https://robertmcatee.net/blog/2026-12-18-catechismus/</id>
+    <link href="https://robertmcatee.net/log/2026-12-18-catechismus/"/>
+    <id>https://robertmcatee.net/log/2026-12-18-catechismus/</id>
     <published>2026-12-18T12:00:00-06:00</published>
     <updated>2026-12-18T12:00:00-06:00</updated>
     <content type="html">&lt;p&gt;Catechismus is Biblia&#x27;s engine turned to a catechism. The reader is
@@ -197,8 +197,8 @@ href=&quot;https://github.com/robertmcatee/catechismus&quot;&gt;Source&lt;/a&gt;
   </entry>
   <entry>
     <title>A mission control for the station</title>
-    <link href="https://robertmcatee.net/blog/2026-12-16-a-mission-control-for-the-station/"/>
-    <id>https://robertmcatee.net/blog/2026-12-16-a-mission-control-for-the-station/</id>
+    <link href="https://robertmcatee.net/log/2026-12-16-a-mission-control-for-the-station/"/>
+    <id>https://robertmcatee.net/log/2026-12-16-a-mission-control-for-the-station/</id>
     <published>2026-12-16T12:00:00-06:00</published>
     <updated>2026-12-16T12:00:00-06:00</updated>
     <content type="html">&lt;p&gt;The station page has a companion: mission control. The station page
@@ -216,8 +216,8 @@ href=&quot;https://github.com/robertmcatee/kj5gby-control&quot;&gt;Source&lt;/a&
   </entry>
   <entry>
     <title>Funded through March 19</title>
-    <link href="https://robertmcatee.net/blog/2026-12-12-funded-through-march-19/"/>
-    <id>https://robertmcatee.net/blog/2026-12-12-funded-through-march-19/</id>
+    <link href="https://robertmcatee.net/log/2026-12-12-funded-through-march-19/"/>
+    <id>https://robertmcatee.net/log/2026-12-12-funded-through-march-19/</id>
     <published>2026-12-12T12:00:00-06:00</published>
     <updated>2026-12-12T12:00:00-06:00</updated>
     <content type="html">&lt;p&gt;The stopgap in the entry below has been replaced. H.R. 1520 was
@@ -232,8 +232,8 @@ href=&quot;https://robertmcatee.net/funding/&quot;&gt;robertmcatee.net/funding&l
   </entry>
   <entry>
     <title>Biblia, and Saigo again</title>
-    <link href="https://robertmcatee.net/blog/2026-12-10-biblia-and-saigo-again/"/>
-    <id>https://robertmcatee.net/blog/2026-12-10-biblia-and-saigo-again/</id>
+    <link href="https://robertmcatee.net/log/2026-12-10-biblia-and-saigo-again/"/>
+    <id>https://robertmcatee.net/log/2026-12-10-biblia-and-saigo-again/</id>
     <published>2026-12-10T12:00:00-06:00</published>
     <updated>2026-12-10T12:00:00-06:00</updated>
     <content type="html">&lt;p&gt;Two small things in one evening.&lt;/p&gt;
@@ -261,8 +261,8 @@ href=&quot;https://robertmcatee.net/saigo/&quot;&gt;robertmcatee.net/saigo&lt;/a
   </entry>
   <entry>
     <title>Super flumina Babylonis</title>
-    <link href="https://robertmcatee.net/blog/2026-12-08-super-flumina-babylonis/"/>
-    <id>https://robertmcatee.net/blog/2026-12-08-super-flumina-babylonis/</id>
+    <link href="https://robertmcatee.net/log/2026-12-08-super-flumina-babylonis/"/>
+    <id>https://robertmcatee.net/log/2026-12-08-super-flumina-babylonis/</id>
     <published>2026-12-08T12:00:00-06:00</published>
     <updated>2026-12-08T12:00:00-06:00</updated>
     <content type="html">&lt;p&gt;A page made the rounds this week: a pelican riding a bicycle, drawn
@@ -303,8 +303,8 @@ href=&quot;https://github.com/robertmcatee/super-flumina&quot;&gt;Source&lt;/a&g
   </entry>
   <entry>
     <title>Is the government funded?</title>
-    <link href="https://robertmcatee.net/blog/2026-12-07-is-the-government-funded/"/>
-    <id>https://robertmcatee.net/blog/2026-12-07-is-the-government-funded/</id>
+    <link href="https://robertmcatee.net/log/2026-12-07-is-the-government-funded/"/>
+    <id>https://robertmcatee.net/log/2026-12-07-is-the-government-funded/</id>
     <published>2026-12-07T12:00:00-06:00</published>
     <updated>2026-12-07T12:00:00-06:00</updated>
     <content type="html">&lt;p&gt;The shutdown counters on the news sites are bloated — ads, tickers,
@@ -328,15 +328,15 @@ so, with that bill&#x27;s stage, where a reader can find it.&lt;/p&gt;
 &lt;li&gt;&lt;a
 href=&quot;https://robertmcatee.net/funding/&quot;&gt;robertmcatee.net/funding&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src=&quot;https://robertmcatee.net/blog/government-never-funded.png&quot;
+&lt;p&gt;&lt;img src=&quot;https://robertmcatee.net/log/government-never-funded.png&quot;
 style=&quot;width:100%;max-width:560px;height:auto;&quot;
 alt=&quot;Wait, the government isn&amp;#39;t funded? It never was.&quot; /&gt;&lt;/p&gt;
 </content>
   </entry>
   <entry>
     <title>A vCard for coats of arms</title>
-    <link href="https://robertmcatee.net/blog/2026-11-30-a-vcard-for-coats-of-arms/"/>
-    <id>https://robertmcatee.net/blog/2026-11-30-a-vcard-for-coats-of-arms/</id>
+    <link href="https://robertmcatee.net/log/2026-11-30-a-vcard-for-coats-of-arms/"/>
+    <id>https://robertmcatee.net/log/2026-11-30-a-vcard-for-coats-of-arms/</id>
     <published>2026-11-30T12:00:00-06:00</published>
     <updated>2026-11-30T12:00:00-06:00</updated>
     <content type="html">&lt;p&gt;In 2018 two registries recorded my arms: the Society of American
@@ -364,8 +364,8 @@ arms inherited. That is what a pilot is for.&lt;/p&gt;
   </entry>
   <entry>
     <title>This log, again</title>
-    <link href="https://robertmcatee.net/blog/2026-11-21-this-log-again/"/>
-    <id>https://robertmcatee.net/blog/2026-11-21-this-log-again/</id>
+    <link href="https://robertmcatee.net/log/2026-11-21-this-log-again/"/>
+    <id>https://robertmcatee.net/log/2026-11-21-this-log-again/</id>
     <published>2026-11-21T12:00:00-06:00</published>
     <updated>2026-11-21T12:00:00-06:00</updated>
     <content type="html">&lt;p&gt;Four years between posts is long enough. This page is a project log
@@ -379,8 +379,8 @@ it and the station page finally point at QRZ the same way.&lt;/p&gt;
   </entry>
   <entry>
     <title>The Guile servers go public</title>
-    <link href="https://robertmcatee.net/blog/2026-11-21-the-guile-servers-go-public/"/>
-    <id>https://robertmcatee.net/blog/2026-11-21-the-guile-servers-go-public/</id>
+    <link href="https://robertmcatee.net/log/2026-11-21-the-guile-servers-go-public/"/>
+    <id>https://robertmcatee.net/log/2026-11-21-the-guile-servers-go-public/</id>
     <published>2026-11-21T12:00:00-06:00</published>
     <updated>2026-11-21T12:00:00-06:00</updated>
     <content type="html">&lt;p&gt;The guile-web-server-example repo finally holds the servers that were
@@ -393,8 +393,8 @@ publishing.&lt;/p&gt;
   </entry>
   <entry>
     <title>ShellBeacon gets a proper page</title>
-    <link href="https://robertmcatee.net/blog/2026-11-07-shellbeacon-gets-a-proper-page/"/>
-    <id>https://robertmcatee.net/blog/2026-11-07-shellbeacon-gets-a-proper-page/</id>
+    <link href="https://robertmcatee.net/log/2026-11-07-shellbeacon-gets-a-proper-page/"/>
+    <id>https://robertmcatee.net/log/2026-11-07-shellbeacon-gets-a-proper-page/</id>
     <published>2026-11-07T12:00:00-06:00</published>
     <updated>2026-11-07T12:00:00-06:00</updated>
     <content type="html">&lt;p&gt;The ShellBeacon repo was renamed to just shellbeacon, given a real
@@ -405,8 +405,8 @@ start. The fork is a project now, not a pile of scripts on a Pi.&lt;/p&gt;
   </entry>
   <entry>
     <title>A live station page</title>
-    <link href="https://robertmcatee.net/blog/2026-11-07-a-live-station-page/"/>
-    <id>https://robertmcatee.net/blog/2026-11-07-a-live-station-page/</id>
+    <link href="https://robertmcatee.net/log/2026-11-07-a-live-station-page/"/>
+    <id>https://robertmcatee.net/log/2026-11-07-a-live-station-page/</id>
     <published>2026-11-07T12:00:00-06:00</published>
     <updated>2026-11-07T12:00:00-06:00</updated>
     <content type="html">&lt;p&gt;The KJ5GBY station page went live here on the Pi: the telemetry the
@@ -419,8 +419,8 @@ say-it-now announcement, and an action log.&lt;/p&gt;
   </entry>
   <entry>
     <title>The beacon learns telemetry</title>
-    <link href="https://robertmcatee.net/blog/2026-10-17-the-beacon-learns-telemetry/"/>
-    <id>https://robertmcatee.net/blog/2026-10-17-the-beacon-learns-telemetry/</id>
+    <link href="https://robertmcatee.net/log/2026-10-17-the-beacon-learns-telemetry/"/>
+    <id>https://robertmcatee.net/log/2026-10-17-the-beacon-learns-telemetry/</id>
     <published>2026-10-17T12:00:00-06:00</published>
     <updated>2026-10-17T12:00:00-06:00</updated>
     <content type="html">&lt;p&gt;The Pi took a full round of updates and the beacon grew up: every
@@ -433,8 +433,8 @@ aprs.fi.&lt;/p&gt;
   </entry>
   <entry>
     <title>Trying to Join the 1kb Club</title>
-    <link href="https://robertmcatee.net/blog/2022-11-17-trying-to-join-the-1kb-club/"/>
-    <id>https://robertmcatee.net/blog/2022-11-17-trying-to-join-the-1kb-club/</id>
+    <link href="https://robertmcatee.net/log/2022-11-17-trying-to-join-the-1kb-club/"/>
+    <id>https://robertmcatee.net/log/2022-11-17-trying-to-join-the-1kb-club/</id>
     <published>2022-11-17T12:00:00-06:00</published>
     <updated>2022-11-17T12:00:00-06:00</updated>
     <content type="html">&lt;p&gt;I have submitted this domain to the 1kb Club. If it is accepted it
@@ -444,8 +444,8 @@ will appear on the group&#x27;s website.&lt;/p&gt;
   </entry>
   <entry>
     <title>Hello World</title>
-    <link href="https://robertmcatee.net/blog/2022-08-04-hello-world/"/>
-    <id>https://robertmcatee.net/blog/2022-08-04-hello-world/</id>
+    <link href="https://robertmcatee.net/log/2022-08-04-hello-world/"/>
+    <id>https://robertmcatee.net/log/2022-08-04-hello-world/</id>
     <published>2022-08-04T12:00:00-06:00</published>
     <updated>2022-08-04T12:00:00-06:00</updated>
     <content type="html">&lt;p&gt;I have redone this site once more. I am opting to use Emacs
@@ -454,8 +454,8 @@ org-mode&#x27;s ox-export tool. That&#x27;s all for now.&lt;/p&gt;
   </entry>
   <entry>
     <title>A tartan, registered</title>
-    <link href="https://robertmcatee.net/blog/2020-04-14-a-tartan-registered/"/>
-    <id>https://robertmcatee.net/blog/2020-04-14-a-tartan-registered/</id>
+    <link href="https://robertmcatee.net/log/2020-04-14-a-tartan-registered/"/>
+    <id>https://robertmcatee.net/log/2020-04-14-a-tartan-registered/</id>
     <published>2020-04-14T12:00:00-06:00</published>
     <updated>2020-04-14T12:00:00-06:00</updated>
     <content type="html">&lt;p&gt;Backfilled while reviving this log, because it belongs in the record:
@@ -471,8 +471,8 @@ Register of Tartans — ref. 12817&lt;/a&gt;&lt;/li&gt;
   </entry>
   <entry>
     <title>A coat of arms, assumed</title>
-    <link href="https://robertmcatee.net/blog/2017-08-07-a-coat-of-arms-assumed/"/>
-    <id>https://robertmcatee.net/blog/2017-08-07-a-coat-of-arms-assumed/</id>
+    <link href="https://robertmcatee.net/log/2017-08-07-a-coat-of-arms-assumed/"/>
+    <id>https://robertmcatee.net/log/2017-08-07-a-coat-of-arms-assumed/</id>
     <published>2017-08-07T12:00:00-06:00</published>
     <updated>2017-08-07T12:00:00-06:00</updated>
     <content type="html">&lt;p&gt;Assumed my arms at San Antonio. Recorded with:&lt;/p&gt;
