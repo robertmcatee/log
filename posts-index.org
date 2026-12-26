@@ -162,6 +162,38 @@ America were printed in it.
 - [[https://github.com/robertmcatee/tobacco][Source]]
 
 * Log
+** 2026-12-25 The house, rearranged
+The main site has been rebuilt as one house. The root page is a
+calling card and nothing more, in the livery — burgundy and
+goldenrod, set in Tobacco Serif — with two links on it: Work and
+Writing.
+
+The work stands on one shelf, grouped by theme instead of
+ranked: the Record, the Workshop, Civic Tools, Games, and Their
+Own. The writing stands here, in this log, which has moved from
+/blog to /log; the old address answers with a redirect that
+carries every path across, and the log now publishes an Atom
+feed. Each room keeps its own dress — the Record in Tobacco
+Serif on paper, the workshop in Solarized on cenzontle.us, the
+two civic tools in the federal design system's style — and the
+GitHub profile has been re-cut from the shelf, so it says what
+the shelf says.
+
+- [[https://robertmcatee.net/][robertmcatee.net]]
+- [[https://robertmcatee.net/projects][Projects]]
+- [[https://robertmcatee.net/log/feed.xml][The Log's feed]]
+
+** 2026-12-25 A band at the top
+Every page of the house now carries the same band at the top:
+burgundy, with three stops in goldenrod — my name to the front
+door, Projects, and the Log. Rooms that have nav bars of their
+own keep them; the band sits above and does the house's work
+only. At the foot of the long pages — the tobacco pages, this
+log, and the Roll — stands the shelf's map, grouped as the
+shelf is grouped, with the colophon under it: Robert McAtee,
+San Antonio, Texas, robertmcatee.net. The shelf itself takes
+the colophon alone. The tools and the games take neither.
+
 ** 2026-12-24 The Roll of Arms of Bexar
 The College of Arms of Bexar is the heraldic body I founded on
 1 November 2026, on the Spanish pattern: a Cronista Rey de Armas
@@ -463,6 +495,26 @@ subsquare, the grid square, and a range chart with true 5, 10, and
 20-mile rings. A login-protected control panel followed — voice and
 RF switches, a say-it-now announcement, and an action log.
 
+** 2026-11-05 The Kajukenbo family tree
+The Kajukenbo family tree is the lineage of Kajukenbo,
+charted: more than ten thousand practitioners, and the lines
+that connect them — teacher to student, school to school —
+published as an interactive tree that can be searched and
+walked. It stands on the shelf under Their Own, with its page
+on the main domain and its source beside it.
+
+- [[https://robertmcatee.net/kajukenbo-family-tree/][The tree]]
+- [[https://github.com/robertmcatee/kajukenbo-family-tree][Source]]
+
+** 2026-10-28 Cozy Cats
+Cozy Cats is a puzzle game for Android: sort the cats, cozy
+up. It is a paid game, in production on Google Play since
+October 2026, and it has its own small page under the main
+domain with the rest of the games on the shelf.
+
+- [[https://robertmcatee.net/cozycats/][About the game]]
+- [[https://github.com/robertmcatee/cozycats][Source]]
+
 ** 2026-10-17 The beacon learns telemetry
 The Pi took a full round of updates and the beacon grew up: every
 cycle now sends a telemetry packet alongside the position — CPU
@@ -470,6 +522,14 @@ temperature, load, free memory, disk use, uptime, and a web-server
 health bit, with the standard PARM, UNIT, EQNS, and BITS definitions
 to describe it. The station became its own little public dashboard
 on aprs.fi.
+
+** 2026-10-16 Gembe & Watson
+Gembe & Watson is a family website, and the home of a small
+joint venture. It is kept simple on purpose, and it stands on
+the shelf under Their Own.
+
+- [[https://gembeandwatson.com][gembeandwatson.com]]
+- [[https://github.com/robertmcatee/gembeandwatson.com][Source]]
 
 ** 2022-11-17 Trying to Join the 1kb Club
 I have submitted this domain to the 1kb Club. If it is accepted it will appear on the group's website.

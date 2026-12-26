@@ -1,0 +1,7 @@
+Cozy Cats is a puzzle game for Android: sort the cats, cozy
+up. It is a paid game, in production on Google Play since
+October 2026, and it has its own small page under the main
+domain with the rest of the games on the shelf.
+
+- [[https://robertmcatee.net/cozycats/][About the game]]
+- [[https://github.com/robertmcatee/cozycats][Source]]

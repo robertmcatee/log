@@ -1,0 +1,19 @@
+The main site has been rebuilt as one house. The root page is a
+calling card and nothing more, in the livery — burgundy and
+goldenrod, set in Tobacco Serif — with two links on it: Work and
+Writing.
+
+The work stands on one shelf, grouped by theme instead of
+ranked: the Record, the Workshop, Civic Tools, Games, and Their
+Own. The writing stands here, in this log, which has moved from
+/blog to /log; the old address answers with a redirect that
+carries every path across, and the log now publishes an Atom
+feed. Each room keeps its own dress — the Record in Tobacco
+Serif on paper, the workshop in Solarized on cenzontle.us, the
+two civic tools in the federal design system's style — and the
+GitHub profile has been re-cut from the shelf, so it says what
+the shelf says.
+
+- [[https://robertmcatee.net/][robertmcatee.net]]
+- [[https://robertmcatee.net/projects][Projects]]
+- [[https://robertmcatee.net/log/feed.xml][The Log's feed]]
