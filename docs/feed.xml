@@ -5,8 +5,29 @@
   <link href="https://robertmcatee.net/log/feed.xml" rel="self"/>
   <link href="https://robertmcatee.net/log/"/>
   <id>https://robertmcatee.net/log/</id>
-  <updated>2026-12-25T12:00:00-06:00</updated>
+  <updated>2026-12-26T12:00:00-06:00</updated>
   <author><name>Robert McAtee</name><uri>https://robertmcatee.net/</uri></author>
+  <entry>
+    <title>Daily Overworld</title>
+    <link href="https://robertmcatee.net/log/2026-12-26-daily-overworld/"/>
+    <id>https://robertmcatee.net/log/2026-12-26-daily-overworld/</id>
+    <published>2026-12-26T12:00:00-06:00</published>
+    <updated>2026-12-26T12:00:00-06:00</updated>
+    <content type="html">&lt;p&gt;A daily Minecraft almanac. A card a day: Monday Mobs, Tuesday Biome,
+Wednesday Workbench, Thursday Treasure, Friday Farms, Saturday Seed,
+Sunday Survival. Every card covers Java and Bedrock both — Bob plays
+Bedrock on the Switch. The page is at robertmcatee.net/dailyoverworld;
+the daily posts run on X as @DailyOverworld. First card, Monday Mobs:
+the Warden, goes out Monday, December 28.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a
+href=&quot;https://robertmcatee.net/dailyoverworld&quot;&gt;robertmcatee.net/dailyoverworld&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://x.com/DailyOverworld&quot;&gt;Daily Overworld on X&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a
+href=&quot;https://github.com/robertmcatee/dailyoverworld&quot;&gt;Source&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
   <entry>
     <title>The house, rearranged</title>
     <link href="https://robertmcatee.net/log/2026-12-25-the-house-rearranged/"/>

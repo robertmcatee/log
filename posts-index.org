@@ -162,6 +162,19 @@ America were printed in it.
 - [[https://github.com/robertmcatee/tobacco][Source]]
 
 * Log
+** 2026-12-26 Daily Overworld
+A daily Minecraft almanac. A card a day: Monday Mobs, Tuesday
+Biome, Wednesday Workbench, Thursday Treasure, Friday Farms,
+Saturday Seed, Sunday Survival. Every card covers Java and
+Bedrock both — Bob plays Bedrock on the Switch. The page is at
+robertmcatee.net/dailyoverworld; the daily posts run on X as
+@DailyOverworld. First card, Monday Mobs: the Warden, goes out
+Monday, December 28.
+
+- [[https://robertmcatee.net/dailyoverworld][robertmcatee.net/dailyoverworld]]
+- [[https://x.com/DailyOverworld][Daily Overworld on X]]
+- [[https://github.com/robertmcatee/dailyoverworld][Source]]
+
 ** 2026-12-25 The house, rearranged
 The main site has been rebuilt as one house. The root page is a
 calling card and nothing more, in the livery — burgundy and
