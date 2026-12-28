@@ -77,8 +77,8 @@ for date, stem, src in entries:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{html.escape(title)} — Robert McAtee</title>
-<link rel="alternate" type="application/atom+xml" title="The Log — Robert McAtee" href="/log/feed.xml">
+<title>{html.escape(title)} — Robert MᶜAtee</title>
+<link rel="alternate" type="application/atom+xml" title="The Log — Robert MᶜAtee" href="/log/feed.xml">
 <link rel="stylesheet" href="https://robertmcatee.net/assets/estate/estate.css">
 <script src="https://robertmcatee.net/assets/estate/estate.js" defer></script>
 <style>{CSS.replace('FPATH','..')}</style>
@@ -114,9 +114,9 @@ index = f"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Log — Robert McAtee</title>
-<meta name="description" content="The project log of Robert McAtee — what was built, why, and what happened when it met the real world.">
-<link rel="alternate" type="application/atom+xml" title="The Log — Robert McAtee" href="/log/feed.xml">
+<title>The Log — Robert MᶜAtee</title>
+<meta name="description" content="The project log of Robert MᶜAtee — what was built, why, and what happened when it met the real world.">
+<link rel="alternate" type="application/atom+xml" title="The Log — Robert MᶜAtee" href="/log/feed.xml">
 <link rel="stylesheet" href="https://robertmcatee.net/assets/estate/estate.css">
 <script src="https://robertmcatee.net/assets/estate/estate.js" defer></script>
 <style>{CSS.replace('FPATH','.')}</style>
@@ -155,13 +155,13 @@ feed_items = '\n'.join(
     for d, t, s, f in feed_entries)
 feed = f"""<?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>The Log — Robert McAtee</title>
-  <subtitle>The project log of Robert McAtee — what was built, why, and what happened when it met the real world.</subtitle>
+  <title>The Log — Robert MᶜAtee</title>
+  <subtitle>The project log of Robert MᶜAtee — what was built, why, and what happened when it met the real world.</subtitle>
   <link href="https://robertmcatee.net/log/feed.xml" rel="self"/>
   <link href="https://robertmcatee.net/log/"/>
   <id>https://robertmcatee.net/log/</id>
   <updated>{rfc3339(feed_entries[0][0])}</updated>
-  <author><name>Robert McAtee</name><uri>https://robertmcatee.net/</uri></author>
+  <author><name>Robert MᶜAtee</name><uri>https://robertmcatee.net/</uri></author>
 {feed_items}
 </feed>
 """

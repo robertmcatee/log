@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>The Log — Robert McAtee</title>
-  <subtitle>The project log of Robert McAtee — what was built, why, and what happened when it met the real world.</subtitle>
+  <title>The Log — Robert MᶜAtee</title>
+  <subtitle>The project log of Robert MᶜAtee — what was built, why, and what happened when it met the real world.</subtitle>
   <link href="https://robertmcatee.net/log/feed.xml" rel="self"/>
   <link href="https://robertmcatee.net/log/"/>
   <id>https://robertmcatee.net/log/</id>
   <updated>2026-12-26T12:00:00-06:00</updated>
-  <author><name>Robert McAtee</name><uri>https://robertmcatee.net/</uri></author>
+  <author><name>Robert MᶜAtee</name><uri>https://robertmcatee.net/</uri></author>
   <entry>
     <title>Daily Overworld</title>
     <link href="https://robertmcatee.net/log/2026-12-26-daily-overworld/"/>
