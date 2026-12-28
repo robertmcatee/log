@@ -28,10 +28,6 @@ CSS = """
   .toc .p{color:var(--muted);margin:.1em 0 0}
   footer{text-align:center;color:var(--muted);font-size:.9rem;margin-top:34px}
   .back{font-size:.95rem}
-  @font-face{font-family:'Tobacco Serif';src:url('FPATH/TobaccoSerif-Regular-0.5.otf') format('opentype');font-weight:400;font-style:normal;font-display:swap}
-  @font-face{font-family:'Tobacco Serif';src:url('FPATH/TobaccoSerif-Italic-0.5.otf') format('opentype');font-weight:400;font-style:italic;font-display:swap}
-  @font-face{font-family:'Tobacco Serif';src:url('FPATH/TobaccoSerif-Bold-0.5.otf') format('opentype');font-weight:700;font-style:normal;font-display:swap}
-  @font-face{font-family:'Tobacco Serif';src:url('FPATH/TobaccoSerif-BoldItalic-0.5.otf') format('opentype');font-weight:700;font-style:italic;font-display:swap}
 """
 
 def fmt_date(d):
@@ -39,12 +35,7 @@ def fmt_date(d):
 
 # The house ribbon (2026-12-25): the livery band that rides at the top of every
 # page of the house — the door, the Shelf, and the Log. Webring stops, nothing more.
-RIBBON = ('<div style="background:#58111A;color:#DAA520;font-family:\'Tobacco Serif\',Georgia,'
-          '\'Times New Roman\',serif;display:flex;justify-content:space-between;align-items:center;'
-          'padding:7px 14px;font-size:13.5px;line-height:1.4">'
-          '<a href="https://robertmcatee.net/" style="color:#DAA520;text-decoration:none;letter-spacing:.14em">ROBERT MᶜATEE</a>'
-          '<span><a href="https://robertmcatee.net/projects" style="color:#DAA520;text-decoration:none;margin-left:16px">Projects</a>'
-          '<a href="https://robertmcatee.net/log" style="color:#DAA520;text-decoration:none;margin-left:16px">The Log</a></span></div>')
+RIBBON = '<div data-estate-ribbon></div>'
 
 entries = []
 for fn in sorted(os.listdir(POSTS), reverse=True):
@@ -88,6 +79,8 @@ for date, stem, src in entries:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)} — Robert McAtee</title>
 <link rel="alternate" type="application/atom+xml" title="The Log — Robert McAtee" href="/log/feed.xml">
+<link rel="stylesheet" href="https://robertmcatee.net/assets/estate/estate.css">
+<script src="https://robertmcatee.net/assets/estate/estate.js" defer></script>
 <style>{CSS.replace('FPATH','..')}</style>
 </head>
 <body>
@@ -102,7 +95,7 @@ for date, stem, src in entries:
   <article>
 {frag}
   </article>
-  <footer style="border-top:1.5px solid #c9ba98;margin-top:44px;padding:18px 2px 8px;font-family:'Tobacco Serif',Georgia,'Times New Roman',serif;color:#33241a;font-size:13.5px;line-height:1.45"><div style="display:flex;flex-wrap:wrap;gap:12px 28px"><div style="min-width:118px"><p style="font-size:11px;letter-spacing:.16em;color:#7a6a55;margin:0 0 5px;border-bottom:1px solid #c9ba98;padding-bottom:3px">THE RECORD</p><a href="https://robertmcatee.net/tobacco/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Tobacco Serif</a><a href="https://robertmcatee.net/biblia/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Biblia</a><a href="https://robertmcatee.net/bexarcollegeofarms/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">The Roll of Arms</a><a href="https://robertmcatee.net/bexarcollegeofarms/records.html" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Armorial Record Format</a><a href="https://robertmcatee.net/catechismus/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Catechismus</a><a href="https://robertmcatee.net/super-flumina/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Super Flumina</a><a href="https://www.tartanregister.gov.uk/tartanDetails?ref=12817" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">The MᶜAtee Tartan</a><a href="https://robertmcatee.net/style/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">The House Style</a></div><div style="min-width:118px"><p style="font-size:11px;letter-spacing:.16em;color:#7a6a55;margin:0 0 5px;border-bottom:1px solid #c9ba98;padding-bottom:3px">THE WORKSHOP</p><a href="https://robertmcatee.net/shellbeacon/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">ShellBeacon · KJ5GBY</a><a href="https://robertmcatee.net/saigo/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Saigo</a><a href="https://github.com/robertmcatee/guile-web-server-example" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">The Guile Servers</a></div><div style="min-width:118px"><p style="font-size:11px;letter-spacing:.16em;color:#7a6a55;margin:0 0 5px;border-bottom:1px solid #c9ba98;padding-bottom:3px">CIVIC TOOLS</p><a href="https://robertmcatee.net/funding/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Is the Government Funded?</a><a href="https://robertmcatee.net/pacemaker/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Pacemaker</a></div><div style="min-width:118px"><p style="font-size:11px;letter-spacing:.16em;color:#7a6a55;margin:0 0 5px;border-bottom:1px solid #c9ba98;padding-bottom:3px">GAMES</p><a href="https://robertmcatee.net/cozycats/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Cozy Cats</a><a href="https://robertmcatee.net/pieces-of-eight/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Pieces of Eight</a><a href="https://robertmcatee.net/dailyoverworld/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Daily Overworld</a><a href="https://robertmcatee.net/the-tally/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">The Tally</a><a href="https://robertmcatee.net/loteria/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Lotería</a></div><div style="min-width:118px"><p style="font-size:11px;letter-spacing:.16em;color:#7a6a55;margin:0 0 5px;border-bottom:1px solid #c9ba98;padding-bottom:3px">THEIR OWN</p><a href="https://robertmcatee.net/kajukenbo-family-tree/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Kajukenbo Family Tree</a><a href="https://gembeandwatson.com" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Gembe &amp; Watson</a><a href="https://github.com/robertmcatee/vccc-2026-ti-pc-scheme" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Nativity in the Christmas Block</a></div></div><p style="margin:16px 0 4px;padding-top:10px;border-top:1px solid #c9ba98;text-align:center;color:#7a6a55">Robert McAtee · San Antonio, Texas · <a href="https://robertmcatee.net/" style="color:#33241a">robertmcatee.net</a></p></footer>
+  <div data-estate-footer></div>
 </div>
 </body>
 </html>
@@ -124,6 +117,8 @@ index = f"""<!DOCTYPE html>
 <title>The Log — Robert McAtee</title>
 <meta name="description" content="The project log of Robert McAtee — what was built, why, and what happened when it met the real world.">
 <link rel="alternate" type="application/atom+xml" title="The Log — Robert McAtee" href="/log/feed.xml">
+<link rel="stylesheet" href="https://robertmcatee.net/assets/estate/estate.css">
+<script src="https://robertmcatee.net/assets/estate/estate.js" defer></script>
 <style>{CSS.replace('FPATH','.')}</style>
 </head>
 <body>
@@ -138,7 +133,7 @@ index = f"""<!DOCTYPE html>
   <div class="toc">
 {rows}
   </div>
-  <footer style="border-top:1.5px solid #c9ba98;margin-top:44px;padding:18px 2px 8px;font-family:'Tobacco Serif',Georgia,'Times New Roman',serif;color:#33241a;font-size:13.5px;line-height:1.45"><div style="display:flex;flex-wrap:wrap;gap:12px 28px"><div style="min-width:118px"><p style="font-size:11px;letter-spacing:.16em;color:#7a6a55;margin:0 0 5px;border-bottom:1px solid #c9ba98;padding-bottom:3px">THE RECORD</p><a href="https://robertmcatee.net/tobacco/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Tobacco Serif</a><a href="https://robertmcatee.net/biblia/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Biblia</a><a href="https://robertmcatee.net/bexarcollegeofarms/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">The Roll of Arms</a><a href="https://robertmcatee.net/bexarcollegeofarms/records.html" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Armorial Record Format</a><a href="https://robertmcatee.net/catechismus/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Catechismus</a><a href="https://robertmcatee.net/super-flumina/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Super Flumina</a><a href="https://www.tartanregister.gov.uk/tartanDetails?ref=12817" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">The MᶜAtee Tartan</a><a href="https://robertmcatee.net/style/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">The House Style</a></div><div style="min-width:118px"><p style="font-size:11px;letter-spacing:.16em;color:#7a6a55;margin:0 0 5px;border-bottom:1px solid #c9ba98;padding-bottom:3px">THE WORKSHOP</p><a href="https://robertmcatee.net/shellbeacon/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">ShellBeacon · KJ5GBY</a><a href="https://robertmcatee.net/saigo/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Saigo</a><a href="https://github.com/robertmcatee/guile-web-server-example" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">The Guile Servers</a></div><div style="min-width:118px"><p style="font-size:11px;letter-spacing:.16em;color:#7a6a55;margin:0 0 5px;border-bottom:1px solid #c9ba98;padding-bottom:3px">CIVIC TOOLS</p><a href="https://robertmcatee.net/funding/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Is the Government Funded?</a><a href="https://robertmcatee.net/pacemaker/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Pacemaker</a></div><div style="min-width:118px"><p style="font-size:11px;letter-spacing:.16em;color:#7a6a55;margin:0 0 5px;border-bottom:1px solid #c9ba98;padding-bottom:3px">GAMES</p><a href="https://robertmcatee.net/cozycats/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Cozy Cats</a><a href="https://robertmcatee.net/pieces-of-eight/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Pieces of Eight</a><a href="https://robertmcatee.net/dailyoverworld/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Daily Overworld</a><a href="https://robertmcatee.net/the-tally/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">The Tally</a><a href="https://robertmcatee.net/loteria/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Lotería</a></div><div style="min-width:118px"><p style="font-size:11px;letter-spacing:.16em;color:#7a6a55;margin:0 0 5px;border-bottom:1px solid #c9ba98;padding-bottom:3px">THEIR OWN</p><a href="https://robertmcatee.net/kajukenbo-family-tree/" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Kajukenbo Family Tree</a><a href="https://gembeandwatson.com" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Gembe &amp; Watson</a><a href="https://github.com/robertmcatee/vccc-2026-ti-pc-scheme" style="color:#33241a;text-decoration:none;display:block;padding:1.5px 0">Nativity in the Christmas Block</a></div></div><p style="margin:16px 0 4px;padding-top:10px;border-top:1px solid #c9ba98;text-align:center;color:#7a6a55">Robert McAtee · San Antonio, Texas · <a href="https://robertmcatee.net/" style="color:#33241a">robertmcatee.net</a> · <a href="feed.xml" style="color:#33241a">Feed</a></p></footer>
+  <div data-estate-footer data-feed-link="feed.xml"></div>
 </div>
 </body>
 </html>
