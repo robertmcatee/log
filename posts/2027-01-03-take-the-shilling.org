@@ -1,0 +1,99 @@
+Microsoft CEO Satya Nadella's essay [[https://x.com/satyanadella/status/2137211713187713495][A Golden Age for the Living]] draws
+heavily on Ada Palmer's history of the Renaissance to argue that
+a golden age only counts if it improves life for the people
+living through it. Measuring progress by real human outcomes, and
+building institutions that learn, are sensible goals on paper.
+
+The trouble is that the essay dances right around economics,
+power, and a basic sense of proportion.
+
+Start with the Renaissance name-dropping. Dropping Cesare Borgia,
+Francesco Sforza, and Machiavelli's mercenaries into a corporate
+essay about AI safety reads like goofy /Prince/ cosplay. Sforza
+was hired to defend Milan and ended up ruling it — with armed
+men, bloodshed, and brute force, not because someone gave him
+overly broad API permissions. Machiavelli wasn't writing
+product-management memos about insider risk. He was writing
+about the literal foundation of human politics: extreme
+violence, and who holds the monopoly on it. Treating a chatbot
+or an automated workflow like a Renaissance warlord blurs the
+line between software engineering and state coercion, and makes
+routine questions of corporate liability sound like epic
+statecraft.
+
+His swipe at the Church is just as flattened. Pitting the Index
+of Prohibited Books against Francis Bacon and the Royal Society
+is a tired cartoon of Renaissance history. For centuries,
+monasteries preserved the classical manuscripts. Italy's first
+printing press was set up inside the Benedictine monastery at
+Subiaco about 1464; it printed Cicero in 1465 and Augustine's
+/City of God/ in 1467, and when the printers ran out of money in
+1472, they appealed to Pope Sixtus IV for help. The papal Index
+did not arrive until 1559, roughly a century after Gutenberg, in
+the middle of the Reformation and Europe's religious wars.
+Treating it as a backward panic over a new technology ignores
+the crisis that produced it. It is also a little rich coming
+from Big Tech, which enforces its own version of a prohibited
+list every day through content moderation, safety filters, and
+terms of service — just rebranded as "guardrails."
+
+Then there is his call to "keep authority with people." That
+phrase sounds reassuring until you ask which people. It
+certainly isn't the common person. Companies like Microsoft
+already hold the authority, the capital, the infrastructure, and
+the emergency brakes, and their business model relies on keeping
+that control centralized rather than handing real autonomy to
+users. Talking about human authority as if humanity were one
+unified committee hides the obvious reality: this isn't humans
+versus rogue machines. It's a handful of massive incumbents
+versus everyone else.
+
+The printing-press analogy breaks down the same way. Nadella
+notes that Gutenberg's press only changed Europe once Venetian
+merchant ships and Frankfurt book fairs carried books to
+readers. With AI, he argues, we already have the cloud, the PC,
+and the phone, so our job is simply building the skills and
+workflows to use it. That ignores the core difference between
+print and frontier AI: ownership. The printing press
+decentralized production across thousands of independent print
+shops across Europe. Frontier AI concentrates compute and
+capital inside a few firms. Skills alone don't democratize a
+technology if three companies own the press.
+
+If we want a historical parallel that fits, the Saxon Shilling
+works far better than Medici diplomacy. In 1843, K. T. Buggy's
+Irish ballad of that name condemned the young men who took the
+British Army's enlistment payment — accepting the recruiting
+sergeant's shilling was the act of enlisting — trading away
+their independence for a tempting coin in hand. Today, taking
+the shilling is what happens when workers, businesses, and
+smaller nations plug into subsidized AI tools for short-term
+convenience while handing over their workflows, their data, and
+their long-term leverage to centralized stacks they don't own
+and can't easily leave. Access feels like agency, right up
+until the terms change.
+
+Meanwhile, the people carrying the actual cost of this
+transition barely appear in the essay. It says little about
+workers losing bargaining power as automation scales, local
+communities absorbing the energy and water demands of massive
+data centers, or developing nations shut out of the
+semiconductor supply chain entirely. Those aren't governance
+footnotes. They decide whether this era feels like a golden age
+or just a new gilded one.
+
+If we actually want people in charge, the solution isn't warlord
+metaphors, tired digs at the Church, or safety pledges written by
+the incumbents. It's distributing ownership: strong open-weight
+ecosystems that keep real alternatives alive, transparent
+accounting for local energy and water footprints, and real
+economic transitions for displaced workers.
+
+Otherwise, we're just building the digital equivalent of the
+/Mona Lisa/ while quietly asking everyone else to take the
+shilling and call it progress.
+
+#+ATTR_HTML: :alt Enlisting (Taking the King's Shilling), by Edward Villiers Rippingille, c. 1813 — a recruiting party outside an inn, the sergeant offering the shilling :style width:100%;max-width:560px;height:auto;
+[[file:take-the-shilling-rippingille.jpg]]
+
+Image: Edward Villiers Rippingille, Enlisting (Taking the King's Shilling), c. 1813. Public domain, via Wikimedia Commons.

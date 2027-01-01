@@ -67,7 +67,8 @@ for date, stem, src in entries:
     frag = subprocess.run(['pandoc','-f','org','-t','html'],
                           input=src, capture_output=True, text=True).stdout
     frag = frag.replace('vccc-2026-nativity.png','../vccc-2026-nativity.png') \
-               .replace('government-never-funded.png','../government-never-funded.png')
+               .replace('government-never-funded.png','../government-never-funded.png') \
+               .replace('take-the-shilling-rippingille.jpg','../take-the-shilling-rippingille.jpg')
     feed_frag = frag.replace('src="../', 'src="https://robertmcatee.net/log/') \
                     .replace('href="../', 'href="https://robertmcatee.net/log/')
     feed_entries.append((date, title, stem, feed_frag))
@@ -166,6 +167,6 @@ feed = f"""<?xml version="1.0" encoding="utf-8"?>
 </feed>
 """
 open(os.path.join(OUT,'feed.xml'),'w').write(feed)
-for img in ('vccc-2026-nativity.png','government-never-funded.png'):
+for img in ('vccc-2026-nativity.png','government-never-funded.png','take-the-shilling-rippingille.jpg'):
     subprocess.run(['cp', os.path.join(ASSETS,img), os.path.join(OUT,img)], check=True)
 print('built', len(built), 'posts')
