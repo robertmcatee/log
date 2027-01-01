@@ -1,1 +1,0 @@
-I have redone this site once more. I am opting to use Emacs org-mode's ox-export tool. That's all for now.

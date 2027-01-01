@@ -1,6 +1,0 @@
-Gembe & Watson is a family website, and the home of a small
-joint venture. It is kept simple on purpose, and it stands on
-the shelf under Their Own.
-
-- [[https://gembeandwatson.com][gembeandwatson.com]]
-- [[https://github.com/robertmcatee/gembeandwatson.com][Source]]

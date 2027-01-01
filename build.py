@@ -116,7 +116,7 @@ index = f"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Log — Robert MᶜAtee</title>
-<meta name="description" content="The project log of Robert MᶜAtee — what was built, why, and what happened when it met the real world.">
+<meta name="description" content="The Log of Robert MᶜAtee — writing, published here first.">
 <link rel="alternate" type="application/atom+xml" title="The Log — Robert MᶜAtee" href="/log/feed.xml">
 <link rel="stylesheet" href="https://robertmcatee.net/assets/estate/estate.css">
 <script src="https://robertmcatee.net/assets/estate/estate.js" defer></script>
@@ -127,8 +127,8 @@ index = f"""<!DOCTYPE html>
 <div class="wrap">
   <header>
     <h1>THE LOG</h1>
-    <p class="sub">My project log. I build small things, and write down what I built,
-    why, and what happened when it met the real world.</p>
+    <p class="sub">Writing, published here first. What I make stands on the shelf
+    at robertmcatee.net/projects; what I write stands here.</p>
   </header>
   <hr class="rule">
   <div class="toc">
@@ -157,7 +157,7 @@ feed_items = '\n'.join(
 feed = f"""<?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Log — Robert MᶜAtee</title>
-  <subtitle>The project log of Robert MᶜAtee — what was built, why, and what happened when it met the real world.</subtitle>
+  <subtitle>The Log of Robert MᶜAtee — writing, published here first.</subtitle>
   <link href="https://robertmcatee.net/log/feed.xml" rel="self"/>
   <link href="https://robertmcatee.net/log/"/>
   <id>https://robertmcatee.net/log/</id>

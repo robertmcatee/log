@@ -1,9 +1,0 @@
-The station page has a companion: mission control. The station
-page is a snapshot, regenerated on a timer; this one is live --
-the browser fetches the station's telemetry file from the Pi
-every sixty seconds and keeps it on screen. The page lives on
-GitHub Pages, but the telemetry still comes from the Pi, which
-is rather the point of the station.
-
-- [[https://robertmcatee.net/kj5gby-control/][robertmcatee.net/kj5gby-control]]
-- [[https://github.com/robertmcatee/kj5gby-control][Source]]

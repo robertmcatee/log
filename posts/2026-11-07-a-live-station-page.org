@@ -1,6 +1,0 @@
-The KJ5GBY station page went live here on the Pi: the telemetry the
-beacon transmits, decoded into a table; patio weather from a 433 MHz
-sensor with a 24-hour sparkline; and locator charts for the
-subsquare, the grid square, and a range chart with true 5, 10, and
-20-mile rings. A login-protected control panel followed — voice and
-RF switches, a say-it-now announcement, and an action log.
