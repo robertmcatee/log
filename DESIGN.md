@@ -12,6 +12,10 @@ The Log (robertmcatee.net/log) is in the **Record** register: paper, Tobacco Ser
 
 Type: 'Tobacco Serif', Georgia, 'Times New Roman', serif; line-height 1.6. Articles sit on tiles with 26px vertical rhythm.
 
+## Night scheme
+
+The canon night scheme (Style of Record, "The night scheme," ruled 2027-01-02): build.py's template carries a `@media (prefers-color-scheme: dark)` block re-declaring the tokens by role — `--paper: #171009`, `--tile: #241a12`, `--ink: #f7f1e1`, `--muted: #b39b72`, `--border: #8a7a58`. No toggle, no JavaScript; light rendering is unchanged. Crimson survives as filled ground only (the kit ribbon) and crimson text becomes gold — the Log sets no crimson text of its own; the grouped footer takes the kit's own night block in estate.css. Artwork in posts keeps its own ground.
+
 ## Kit
 
 On the estate kit in full: estate.css and estate.js from robertmcatee.net/assets/estate/, the ribbon at the top, the grouped footer with the feed link at the foot. The kit supplies the Tobacco Serif faces and the .mc name form; this repo carries no local copies of shared blocks.
